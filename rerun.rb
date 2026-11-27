@@ -5,21 +5,21 @@
 class Rerun < Formula
   desc "re-run a command on file system changes"
   homepage "https://github.com/golang-cz/rerun"
-  version "0.7.0"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/golang-cz/rerun/releases/download/v0.7.0/rerun.darwin-amd64"
-      sha256 "4c21cc07420b83da644f9f9678ccc40de82b2fbee39a9229acb2ce184be73138"
+      url "https://github.com/golang-cz/rerun/releases/download/v0.8.0/rerun.darwin-amd64"
+      sha256 "f0d57aa24827d40f56e442fb8a841ff5c81de0d9bc19e34438880afe8c0f5795"
 
       define_method(:install) do
         bin.install "rerun.darwin-amd64" => "rerun"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/golang-cz/rerun/releases/download/v0.7.0/rerun.darwin-arm64"
-      sha256 "220dad68ec4cc649f576950074543e3911a710d4277590470d649fcee8a7f445"
+      url "https://github.com/golang-cz/rerun/releases/download/v0.8.0/rerun.darwin-arm64"
+      sha256 "76863cab04f98e24272246df295cbd7b7002d9a0b8e41f5c53705664c381ceb7"
 
       define_method(:install) do
         bin.install "rerun.darwin-arm64" => "rerun"
@@ -29,15 +29,15 @@ class Rerun < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/golang-cz/rerun/releases/download/v0.7.0/rerun.linux-amd64"
-      sha256 "c80d4a949a0ee7091d52cf4017cf34059f6089427f69c91c34f8bb3f0fcba295"
+      url "https://github.com/golang-cz/rerun/releases/download/v0.8.0/rerun.linux-amd64"
+      sha256 "139025e17c5b5dc727ab1881fa8d592b99bf1b59a464d5094ca6d27dd49bc728"
       define_method(:install) do
         bin.install "rerun.linux-amd64" => "rerun"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/golang-cz/rerun/releases/download/v0.7.0/rerun.linux-arm64"
-      sha256 "122abedfbf2ce4db309babf8c1c10d66f944097fd8e6b8978282cf8ad229b515"
+      url "https://github.com/golang-cz/rerun/releases/download/v0.8.0/rerun.linux-arm64"
+      sha256 "dfaafe434b9ed40a3831c1ad466c2090b9bd8890d40fae330bcbcd0b12853b93"
       define_method(:install) do
         bin.install "rerun.linux-arm64" => "rerun"
       end
